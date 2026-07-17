@@ -10,7 +10,7 @@ Welcome to my Data Analyst Portfolio! I am passionate about transforming raw dat
 
 - 🎓 M.Sc. in Mathematics
 - 📊 Aspiring Data Analyst
-- 💻 Skilled in SQL, Python, Power BI, Tableau, Excel, and R
+- 💻 Skilled in MySQL, Python, Power BI, Tableau, Excel, and R
 - 📈 Passionate about Data Visualization and Business Intelligence
 
 ---

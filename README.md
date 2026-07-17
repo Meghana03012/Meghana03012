@@ -47,7 +47,4 @@ https://app.powerbi.com/links/0BoNWoohLB?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d52
 ## 📫 Contact
 
 📧 Email: meghanawork81@gmail.com
-
-💻 GitHub: https://github.com/meghana03012
-
 🔗 LinkedIn: https://linkedin.com/in/meghana-m-gowda

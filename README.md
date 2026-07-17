@@ -1,16 +1,53 @@
-## Hi there 👋
+# 👋 Hi, I'm Meghana M
 
-<!--
-**Meghana03012/Meghana03012** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Data Analyst Portfolio
 
-Here are some ideas to get you started:
+Welcome to my Data Analyst Portfolio! I am passionate about transforming raw data into meaningful insights using SQL, Power BI, Tableau, Python, Excel, and R.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🎓 M.Sc. in Mathematics
+- 📊 Aspiring Data Analyst
+- 💻 Skilled in SQL, Python, Power BI, Tableau, Excel, and R
+- 📈 Passionate about Data Visualization and Business Intelligence
+
+---
+
+## 🛠️ Technical Skills
+
+- SQL
+- Python
+- Power BI
+- Tableau
+- Advanced Excel
+- R Programming
+- Data Cleaning
+- Data Visualization
+- Data Modeling
+- Power Query
+- DAX
+- Agile Methodology
+
+---
+
+## 📊 Live Dashboards
+
+### Tableau Public
+
+https://public.tableau.com/app/profile/meghana.m8435
+
+### Power BI
+
+https://app.powerbi.com/links/0BoNWoohLB?ctid=56c1d497-700b-49cf-8f8d-3dd6b20d522f&pbi_source=linkShare
+
+---
+
+## 📫 Contact
+
+📧 Email: meghanawork81@gmail.com
+
+💻 GitHub: https://github.com/meghana03012
+
+🔗 LinkedIn: https://linkedin.com/in/meghana-m-gowda
